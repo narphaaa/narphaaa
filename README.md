@@ -1,6 +1,6 @@
 building tools rn
 - building **[locus](https://locusmaths.co.uk/)** - further maths exam resource aggregator.
-- contributor to **[kitty](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3Anarphaaa+is%3Amerged)** - 20+ merged fixes across the terminal, kittens, remote control and config parsing.
+- contributor to **[kitty](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3Anarphaaa+is%3Amerged)** - 40+ merged fixes across the terminal, kittens, remote control and config parsing.
 - also fixes in **[delta](https://github.com/dandavison/delta)**, **[jq](https://github.com/jqlang/jq)**, **[fastfetch](https://github.com/fastfetch-cli/fastfetch)** and **[vicinae](https://github.com/vicinaehq/vicinae)**
 - worked on 70+ plugins for **[cinder](https://github.com/cindermod/cinder)** - phoenix mod build.
 - made **[premid](https://github.com/PreMiD/Activities)** typegg activity ([#11628](https://github.com/PreMiD/Activities/pull/11628)), shows your races on discord. v1.1.0 with cover art, avatars and pp is in review ([#11676](https://github.com/PreMiD/Activities/pull/11676)).
